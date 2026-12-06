@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
   schedule:
-    - cron: 07 07 * * *
+    - cron: 08 07 * * *
 
 jobs:
   run:
