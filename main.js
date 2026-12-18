@@ -2,9 +2,7 @@ const glados = async () => {
   const cookie = process.env.GLADOS
   if (!cookie) return ['Checkin Skipped', 'Missing GLADOS cookie']
 
-  const ua =
-    process.env.GLADOS_UA ||
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0'
+  const ua ='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0'
 
   try {
     const headers = {
