@@ -10,8 +10,7 @@ const glados = async () => {
     const checkin = await fetch('https://glados.cloud/api/user/checkin', {
       method: 'POST',
       headers: { ...headers, 'content-type': 'application/json' },
-      body: '{"token":"glados.cloud",
-              "tsState":"off"}',
+      body: '{"token":"glados.cloud","tsState":"off"}',
     }).then((r) => r.json())
     const status = await fetch('https://glados.cloud/api/user/status', {
       method: 'GET',
