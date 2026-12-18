@@ -1,4 +1,5 @@
 const glados = async () => {
+  return
   const cookie = process.env.GLADOS
   if (!cookie) return
   try {
